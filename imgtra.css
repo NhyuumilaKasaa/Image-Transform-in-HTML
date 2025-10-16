@@ -1,0 +1,114 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.hero{
+    width: 100%;
+    height: 100vh;
+    background: lightblue;
+    font-family: sans-serif;
+    position: relative;
+}
+
+nav{
+    width: 84%;
+    margin: auto;
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    cursor: pointer;
+    width: 100px;
+}
+
+nav ul li{
+   display: inline-block;
+   list-style: none;
+   margin: 10px 20px; 
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: darkblue;
+}
+
+nav ul li a:hover{
+    color: red;
+}
+
+.info{
+    margin-top: 15%;
+    margin-left: 8%;
+}
+
+.info h1{
+    font-size: 70px;
+    color: #212121;
+    margin-bottom: 20px;
+}
+
+span{
+    color: darkorchid;
+}
+
+.info p{
+    line-height: 22px; /*1.3em*/
+    color: #606163;
+    margin-bottom: 20px;
+}
+
+.info a{
+    text-decoration: none;
+    background: #212121;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-top: 10px;
+    display: inline-block;
+}
+
+.imgbox{
+    height: 80%;
+    width:45%;
+    position: absolute;
+    bottom: 0;
+    right: 100px;
+}
+
+.imgbox img{
+    height: 100%;
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    transition: bottom 1s, left 1s;
+    cursor: pointer;
+}
+
+.imgbox:hover .back{
+    bottom:40px;
+}
+
+.imgbox:hover .main{
+    left: 54%;
+}
+
+.socials{
+    margin-left: 8%;
+    margin-top: 20px;
+}
+
+.socials a{
+    font-size: 30px;
+    color: #606163;
+    margin-right: 20px;
+}
+
+.socials a:hover{
+    color: red;
+}
